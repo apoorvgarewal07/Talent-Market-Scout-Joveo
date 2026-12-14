@@ -1,0 +1,3663 @@
+{
+  "request": {
+    "raw_query": "Engineer, Texas",
+    "role": "Backend Software Engineer",
+    "location": "Austin, Texas",
+    "country_code": "us",
+    "seniority": "mid-level",
+    "work_mode": "hybrid",
+    "currency": "USD",
+    "currency_explicit": false
+  },
+  "stats": {
+    "total_raw_postings": 112,
+    "total_unique_postings": 21,
+    "total_analysed_postings": 21,
+    "skipped_postings": 0,
+    "distinct_employers": 21,
+    "top_employers": [
+      {
+        "company": "Apple",
+        "count": 1,
+        "posting_ids": [
+          "5979982394"
+        ]
+      },
+      {
+        "company": "Base Power Company",
+        "count": 1,
+        "posting_ids": [
+          "5978026926"
+        ]
+      },
+      {
+        "company": "CDK",
+        "count": 1,
+        "posting_ids": [
+          "5992874262"
+        ]
+      },
+      {
+        "company": "CDK Global",
+        "count": 1,
+        "posting_ids": [
+          "5964287802"
+        ]
+      },
+      {
+        "company": "Cirrus Logic",
+        "count": 1,
+        "posting_ids": [
+          "5989718421"
+        ]
+      },
+      {
+        "company": "Co-Intelligence Labs",
+        "count": 1,
+        "posting_ids": [
+          "5967656834"
+        ]
+      },
+      {
+        "company": "CrowdStrike",
+        "count": 1,
+        "posting_ids": [
+          "5970238195"
+        ]
+      },
+      {
+        "company": "Experis",
+        "count": 1,
+        "posting_ids": [
+          "5981041986"
+        ]
+      },
+      {
+        "company": "IBM",
+        "count": 1,
+        "posting_ids": [
+          "5996272946"
+        ]
+      },
+      {
+        "company": "Jobot",
+        "count": 1,
+        "posting_ids": [
+          "5975947797"
+        ]
+      }
+    ],
+    "total_adzuna_matches": 94,
+    "recency_unknown": 0,
+    "nationwide_count": 0,
+    "nationwide_salary": null,
+    "recency_last_7_days": 6,
+    "recency_8_to_30_days": 15,
+    "recency_over_30_days": 0,
+    "share_older_than_30_days": 0.0,
+    "demand_confidence": "Medium",
+    "top_skills": [
+      {
+        "skill": "AI",
+        "count": 9,
+        "share": 0.4286,
+        "posting_ids": [
+          "5967656834",
+          "5970066571",
+          "5970238195",
+          "5980497397",
+          "5981040697",
+          "5987874476",
+          "5990088318",
+          "5996272946",
+          "5999247465"
+        ],
+        "confidence": "Medium"
+      },
+      {
+        "skill": "Distributed Systems",
+        "count": 2,
+        "share": 0.0952,
+        "posting_ids": [
+          "5970238195",
+          "5979200564"
+        ],
+        "confidence": "Low"
+      },
+      {
+        "skill": "Java",
+        "count": 2,
+        "share": 0.0952,
+        "posting_ids": [
+          "5970259495",
+          "5999247465"
+        ],
+        "confidence": "Low"
+      },
+      {
+        "skill": "Analytics",
+        "count": 1,
+        "share": 0.0476,
+        "posting_ids": [
+          "5978026926"
+        ],
+        "confidence": "Low"
+      },
+      {
+        "skill": "AWS",
+        "count": 1,
+        "share": 0.0476,
+        "posting_ids": [
+          "5987874476"
+        ],
+        "confidence": "Low"
+      },
+      {
+        "skill": "Python",
+        "count": 1,
+        "share": 0.0476,
+        "posting_ids": [
+          "5981041105"
+        ],
+        "confidence": "Low"
+      },
+      {
+        "skill": "Rust",
+        "count": 1,
+        "share": 0.0476,
+        "posting_ids": [
+          "5979200564"
+        ],
+        "confidence": "Low"
+      },
+      {
+        "skill": "TypeScript",
+        "count": 1,
+        "share": 0.0476,
+        "posting_ids": [
+          "5975947797"
+        ],
+        "confidence": "Low"
+      }
+    ],
+    "salary": {
+      "currency": "USD",
+      "sample_size": 7,
+      "disclosed_count": 7,
+      "usable_share": 0.3333,
+      "annual_by_id": {
+        "5997015107": 167500.0,
+        "5999247465": 173350.0,
+        "5970238195": 180000.0,
+        "5996272946": 188000.0,
+        "5975947797": 135000.0,
+        "5964287802": 90000.0,
+        "5987874476": 207500.0
+      },
+      "disclosure_share": 0.3333,
+      "excluded_predicted_count": 14,
+      "excluded_outlier_count": 0,
+      "median": 173350.0,
+      "p25": 151250.0,
+      "p75": 184000.0,
+      "band_available": true,
+      "confidence": "Low",
+      "supporting_posting_ids": [
+        "5997015107",
+        "5999247465",
+        "5970238195",
+        "5996272946",
+        "5975947797",
+        "5964287802",
+        "5987874476"
+      ],
+      "notes": [
+        "Excluded 14 Adzuna-predicted salary estimate(s)."
+      ]
+    },
+    "confidence": "Medium",
+    "confidence_reason": "Medium confidence due to sample size 21 (< 30), data coverage 33% (< 50%).",
+    "outlook": "Competitive",
+    "outlook_score": 1,
+    "outlook_signals": [
+      "21 relevant postings across 21 employers.",
+      "6 of 21 dated ads appeared in the past week."
+    ]
+  },
+  "executive_summary": "The Backend Software Engineer search in Austin, Texas found 21 distinct postings across 21 identified employers. 6 postings appeared in the past week. AI appeared in 9 of 21 analysed postings.",
+  "skill_insights": "Mentions are counted once per ad across 21 analysed postings. Skill extraction skipped 0.",
+  "compensation_insights": "7 of 21 ads disclosed pay and 7 were usable. Median annual pay was USD 173,350.00.",
+  "outlook_one_line_reason": "21 relevant ads, 21 employers and 6 new ads in the past week.",
+  "market_outlook_rationale": "Employer advertisements measure demand. Candidate availability remains unknown.",
+  "suggested_job_title": "Backend Software Engineer",
+  "salary_band_recommendation": "USD 151,250.00\u2013184,000.00 per year",
+  "lead_skills": [
+    "AI"
+  ],
+  "recommendations": [
+    "Confirm the most frequent skills with the hiring manager before making them requirements.",
+    "Use the middle half of disclosed pay as a starting point for the offer."
+  ],
+  "questions_asked": [
+    "What specific engineering discipline are you looking for (e.g., Software, Mechanical, Civil)?",
+    "Which city or region in Texas are you targeting, or are you open to remote work?"
+  ],
+  "answers_given": [
+    "Backend Software Engineer",
+    "Austin, Texas, hybrid"
+  ],
+  "assumptions": [
+    "Offline reanalysis of three cached Adzuna pages from the original run. Original intake and Q&A retained. No new requests or broader searches were made.",
+    "This replay uses title matching and literal skill mentions in titles and snippets instead of a fresh model extraction.",
+    "Seniority defaults to mid-level. The role search may include other seniorities and work modes.",
+    "Excluded 67 ads outside the requested area, 12 duplicates and 12 unrelated titles.",
+    "Adjacent software developer and full-stack titles are included. Hybrid eligibility is unverified.",
+    "Only 21 relevant results in scope after 0 broadening attempts (minimum 30).",
+    "Used the market currency USD.",
+    "Work arrangement is a search preference. Some ads omit eligibility details."
+  ],
+  "limitations": [
+    "Adzuna search returns title and short description snippets only; skill counts reflect mentions in title or snippet and are capped at Medium confidence.",
+    "Postings measure hiring demand, not candidate supply; the market outlook is a demand-only proxy.",
+    "Adzuna does not provide an explicit pay-period field; hourly and monthly salaries are inferred from text cues and currency-specific plausible ranges.",
+    "Deduplication uses ID, normalized (title, company, city), and snippet similarity, so some cross-posted listings may remain."
+  ],
+  "errors": [],
+  "attribution": "Powered by The Adzuna API (https://www.adzuna.com/)",
+  "generated_at": "2026-12-12T08:23:00Z",
+  "status": "partial",
+  "evidence": [
+    {
+      "posting": {
+        "job_id": "5997015107",
+        "title": "Backend Software Engineer",
+        "company": "Self Financial",
+        "location": "Austin, Travis County",
+        "salary_min": 155000.0,
+        "salary_max": 180000.0,
+        "salary_is_predicted": false,
+        "currency": "USD",
+        "created": "2026-12-10T01:17:09Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5997015107",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Software Engineer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 18,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "in scope",
+      "skills": []
+    },
+    {
+      "posting": {
+        "job_id": "5991299887",
+        "title": "Senior Lead Software Engineer \u2013 Java/Backend",
+        "company": "Charles Schwab",
+        "location": "Bee Cave, Travis County",
+        "salary_min": 172781.66,
+        "salary_max": 172781.66,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-05T11:11:52Z",
+        "description": "",
+        "url": "https://www.adzuna.com/land/ad/5991299887",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Bee Cave"
+        ],
+        "search_variant": "Backend Software Engineer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 18,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5978026926",
+        "title": "Software Engineer, Backend - Device Analytics",
+        "company": "Base Power Company",
+        "location": "Austin, Travis County",
+        "salary_min": 154443.28,
+        "salary_max": 154443.28,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-11-25T02:23:47Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5978026926",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Software Engineer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 18,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "in scope",
+      "skills": [
+        "Analytics"
+      ]
+    },
+    {
+      "posting": {
+        "job_id": "5981041105",
+        "title": "Staff Software Engineer, Backend Python",
+        "company": "PayPal",
+        "location": "Austin, Travis County",
+        "salary_min": 136514.66,
+        "salary_max": 136514.66,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-11-27T14:19:55Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5981041105",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Software Engineer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 18,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "in scope",
+      "skills": [
+        "Python"
+      ]
+    },
+    {
+      "posting": {
+        "job_id": "5989786559",
+        "title": "Senior Lead Software Engineer - Java/Backend",
+        "company": "Charles Schwab",
+        "location": "Tarrytown, Travis County",
+        "salary_min": 186905.98,
+        "salary_max": 186905.98,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-04T11:40:21Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5989786559",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "search_variant": "Backend Software Engineer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 18,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5999247465",
+        "title": "Staff Software Engineer Java/Backend/AI/Dispute Platform",
+        "company": "Visa",
+        "location": "Austin, Travis County",
+        "salary_min": 133300.0,
+        "salary_max": 213400.0,
+        "salary_is_predicted": false,
+        "currency": "USD",
+        "created": "2026-12-11T03:19:27Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5999247465",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Software Engineer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 18,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "in scope",
+      "skills": [
+        "AI",
+        "Java"
+      ]
+    },
+    {
+      "posting": {
+        "job_id": "5971847751",
+        "title": "Senior Software Engineer, Financial Integrity",
+        "company": "Coinbase",
+        "location": "Tarrytown, Travis County",
+        "salary_min": 162503.84,
+        "salary_max": 162503.84,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-11-19T11:40:12Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5971847751",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "search_variant": "Backend Software Engineer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 18,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5999906419",
+        "title": "Staff Software Engineer, Data Platform",
+        "company": "Coinbase",
+        "location": "Tarrytown, Travis County",
+        "salary_min": 162457.05,
+        "salary_max": 162457.05,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-11T11:45:38Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5999906419",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "search_variant": "Backend Software Engineer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 18,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5999906028",
+        "title": "Software Engineer Full Stack / Backend I (Full Time) - United States",
+        "company": "Cisco",
+        "location": "Tarrytown, Travis County",
+        "salary_min": 119234.52,
+        "salary_max": 119234.52,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-11T11:45:30Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5999906028",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "search_variant": "Backend Software Engineer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 18,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5980497397",
+        "title": "Sr. Software Engineer \u2013 Sustaining Engineering Group (SEG)",
+        "company": "Trend Micro",
+        "location": "Austin, Travis County",
+        "salary_min": 209506.7,
+        "salary_max": 209506.7,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-11-27T02:50:46Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5980497397",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Software Engineer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 18,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "in scope",
+      "skills": [
+        "AI"
+      ]
+    },
+    {
+      "posting": {
+        "job_id": "5980421498",
+        "title": "Staff Software Engineer \u2013 Sustaining Engineering Group (SEG)",
+        "company": "Trend Micro",
+        "location": "Austin, Travis County",
+        "salary_min": 203286.6,
+        "salary_max": 203286.6,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-11-27T01:18:13Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5980421498",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Software Engineer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 18,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "duplicate",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5989970620",
+        "title": "Data And AI Solutions Enginer",
+        "company": "Scadea Solutions Inc",
+        "location": "Bee Cave, Travis County",
+        "salary_min": 105085.6,
+        "salary_max": 105085.6,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-04T15:15:18Z",
+        "description": "",
+        "url": "https://www.adzuna.com/land/ad/5989970620",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Bee Cave"
+        ],
+        "search_variant": "Backend Software Engineer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 18,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "6000450672",
+        "title": "Senior Software Engineer (.NET C# and SQL)",
+        "company": "Fathom Management LLC",
+        "location": "Travis Heights, Travis County",
+        "salary_min": 110000.0,
+        "salary_max": 120000.0,
+        "salary_is_predicted": false,
+        "currency": "USD",
+        "created": "2026-12-11T20:19:08Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/6000450672",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Travis Heights"
+        ],
+        "search_variant": "Backend Software Engineer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 18,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5970238195",
+        "title": "Sr. Software Engineer, Falcon NG-SIEM, FrontTier Expansions (Hybrid)",
+        "company": "CrowdStrike",
+        "location": "Austin, Travis County",
+        "salary_min": 140000.0,
+        "salary_max": 220000.0,
+        "salary_is_predicted": false,
+        "currency": "USD",
+        "created": "2026-11-18T06:53:42Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5970238195",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Software Engineer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 18,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "in scope",
+      "skills": [
+        "AI",
+        "Distributed Systems"
+      ]
+    },
+    {
+      "posting": {
+        "job_id": "5971749645",
+        "title": "Data Engineer II, JVM",
+        "company": "PlayStation",
+        "location": "Austin, Travis County",
+        "salary_min": 150100.0,
+        "salary_max": 225100.0,
+        "salary_is_predicted": false,
+        "currency": "USD",
+        "created": "2026-11-19T09:28:15Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5971749645",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Software Engineer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 18,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "off target",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5991794359",
+        "title": "Senior Systems Engineer \u2013 Angular / Node.js Full-Stack Developer",
+        "company": "Fathom Management LLC",
+        "location": "Travis Heights, Travis County",
+        "salary_min": 110000.0,
+        "salary_max": 120000.0,
+        "salary_is_predicted": false,
+        "currency": "USD",
+        "created": "2026-12-05T20:17:23Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5991794359",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Travis Heights"
+        ],
+        "search_variant": "Backend Software Engineer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 18,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5967006976",
+        "title": "Lead Principal Platform Software Engineer",
+        "company": "Oracle",
+        "location": "Tarrytown, Travis County",
+        "salary_min": 227492.64,
+        "salary_max": 227492.64,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-11-15T11:48:05Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5967006976",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "search_variant": "Backend Software Engineer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 18,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5991332221",
+        "title": "Principal Platform Software Engineer- Oracle Health- US citizenship Required",
+        "company": "Oracle",
+        "location": "Tarrytown, Travis County",
+        "salary_min": 214299.8,
+        "salary_max": 214299.8,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-05T11:51:02Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5991332221",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "search_variant": "Backend Software Engineer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 18,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5963698182",
+        "title": "Core Java Backend Developer",
+        "company": "Digital Masters Inc",
+        "location": "Bee Cave, Travis County",
+        "salary_min": 120158.8,
+        "salary_max": 120158.8,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-11-12T15:53:28Z",
+        "description": "",
+        "url": "https://www.adzuna.com/land/ad/5963698182",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Bee Cave"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5976479485",
+        "title": "Backend/API Developer",
+        "company": "Diverse Lynx Llc",
+        "location": "Bee Cave, Travis County",
+        "salary_min": 201406.67,
+        "salary_max": 201406.67,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-11-23T16:23:50Z",
+        "description": "",
+        "url": "https://www.adzuna.com/land/ad/5976479485",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Bee Cave"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5988273449",
+        "title": "Mid Level Ruby on Rails Backend Developer (Remote)",
+        "company": "GovCIO",
+        "location": "Tarrytown, Travis County",
+        "salary_min": 126804.58,
+        "salary_max": 126804.58,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-03T11:43:39Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5988273449",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5990071603",
+        "title": "Test Automation Engineer \u2013 Java Backend, REST API | Onsite - 72014",
+        "company": "PRIMUS Global Services Inc.",
+        "location": "Bee Cave, Travis County",
+        "salary_min": 82370.46,
+        "salary_max": 82370.46,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-04T19:15:28Z",
+        "description": "",
+        "url": "https://www.adzuna.com/land/ad/5990071603",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Bee Cave"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5989981267",
+        "title": "Sr. AI/ML Engineer (Ex- Apple)",
+        "company": "Aivanta Tech Inc",
+        "location": "Bee Cave, Travis County",
+        "salary_min": 116519.89,
+        "salary_max": 116519.89,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-04T15:19:10Z",
+        "description": "",
+        "url": "https://www.adzuna.com/land/ad/5989981267",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Bee Cave"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5996272946",
+        "title": "Confluent Senior Software Engineer II, Secure Compute",
+        "company": "IBM",
+        "location": "Austin, Travis County",
+        "salary_min": 131000.0,
+        "salary_max": 245000.0,
+        "salary_is_predicted": false,
+        "currency": "USD",
+        "created": "2026-12-09T12:05:44Z",
+        "description": "",
+        "url": "https://www.adzuna.com/land/ad/5996272946",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "in scope",
+      "skills": [
+        "AI"
+      ]
+    },
+    {
+      "posting": {
+        "job_id": "5999914380",
+        "title": "Senior .NET Developer",
+        "company": "Raas Infotek LLC",
+        "location": "Bee Cave, Travis County",
+        "salary_min": 106483.33,
+        "salary_max": 106483.33,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-11T11:49:14Z",
+        "description": "",
+        "url": "https://www.adzuna.com/land/ad/5999914380",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Bee Cave"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5989972318",
+        "title": "Full Stack Software Engineer - AI @ Austin, TX",
+        "company": "VBEST Software Inc",
+        "location": "Bee Cave, Travis County",
+        "salary_min": 104948.49,
+        "salary_max": 104948.49,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-04T15:15:45Z",
+        "description": "",
+        "url": "https://www.adzuna.com/land/ad/5989972318",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Bee Cave"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5989970620",
+        "title": "Data And AI Solutions Enginer",
+        "company": "Scadea Solutions Inc",
+        "location": "Bee Cave, Travis County",
+        "salary_min": 105085.6,
+        "salary_max": 105085.6,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-04T15:15:18Z",
+        "description": "",
+        "url": "https://www.adzuna.com/land/ad/5989970620",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Bee Cave"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5991794359",
+        "title": "Senior Systems Engineer \u2013 Angular / Node.js Full-Stack Developer",
+        "company": "Fathom Management LLC",
+        "location": "Travis Heights, Travis County",
+        "salary_min": 110000.0,
+        "salary_max": 120000.0,
+        "salary_is_predicted": false,
+        "currency": "USD",
+        "created": "2026-12-05T20:17:23Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5991794359",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Travis Heights"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5964887967",
+        "title": "Senior Full Stack Developer (React, TypeScript & Python/FastAPI)",
+        "company": "Conquest Consulting",
+        "location": "Bee Cave, Travis County",
+        "salary_min": 97431.06,
+        "salary_max": 97431.06,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-11-13T13:53:35Z",
+        "description": "",
+        "url": "https://www.adzuna.com/land/ad/5964887967",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Bee Cave"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5969148398",
+        "title": "Senior AI Engineer",
+        "company": "UPLERS INC",
+        "location": "Bee Cave, Travis County",
+        "salary_min": 109194.54,
+        "salary_max": 109194.54,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-11-17T10:09:55Z",
+        "description": "",
+        "url": "https://www.adzuna.com/land/ad/5969148398",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Bee Cave"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5990439424",
+        "title": "Software Engineer - Front End/UI - JS-",
+        "company": "Shree Narayani Networking Solutions Pvt Ltd",
+        "location": "Dessau, Travis County",
+        "salary_min": 148104.6,
+        "salary_max": 148104.6,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-04T23:03:46Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5990439424",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Dessau"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5990439433",
+        "title": "Software Engineer - Front End/UI -",
+        "company": "Nexiva Inc",
+        "location": "Dessau, Travis County",
+        "salary_min": 113856.54,
+        "salary_max": 113856.54,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-04T23:03:46Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5990439433",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Dessau"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5995395252",
+        "title": "Full-Stack Engineer w/ AI",
+        "company": "Shree Narayani Networking Solutions Pvt Ltd",
+        "location": "Dessau, Travis County",
+        "salary_min": 166720.9,
+        "salary_max": 166720.9,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-08T23:06:55Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5995395252",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Dessau"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5989004812",
+        "title": "Front-End Engineer - React & Live Streaming",
+        "company": "SoftPathTechnologies",
+        "location": "Dessau, Travis County",
+        "salary_min": 90287.15,
+        "salary_max": 90287.15,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-03T23:02:12Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5989004812",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Dessau"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5996890207",
+        "title": "Full-Stack Software Engineer",
+        "company": "Shree Narayani Networking Solutions Pvt Ltd",
+        "location": "Dessau, Travis County",
+        "salary_min": 176156.53,
+        "salary_max": 176156.53,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-09T23:14:02Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5996890207",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Dessau"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5967656834",
+        "title": "Junior Full Stack Engineer",
+        "company": "Co-Intelligence Labs",
+        "location": "Austin, Travis County",
+        "salary_min": 73528.84,
+        "salary_max": 73528.84,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-11-16T05:46:04Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5967656834",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "in scope",
+      "skills": [
+        "AI"
+      ]
+    },
+    {
+      "posting": {
+        "job_id": "6000450672",
+        "title": "Senior Software Engineer (.NET C# and SQL)",
+        "company": "Fathom Management LLC",
+        "location": "Travis Heights, Travis County",
+        "salary_min": 110000.0,
+        "salary_max": 120000.0,
+        "salary_is_predicted": false,
+        "currency": "USD",
+        "created": "2026-12-11T20:19:08Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/6000450672",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Travis Heights"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5989718421",
+        "title": "Full\u2011Stack Software Developer (FC-50024371)",
+        "company": "Cirrus Logic",
+        "location": "Austin, Travis County",
+        "salary_min": 101888.01,
+        "salary_max": 101888.01,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-04T10:05:13Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5989718421",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "in scope",
+      "skills": []
+    },
+    {
+      "posting": {
+        "job_id": "5981111320",
+        "title": "Voice Engineer",
+        "company": "Silverlink Technologies LLC",
+        "location": "Bee Cave, Travis County",
+        "salary_min": 107513.32,
+        "salary_max": 107513.32,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-11-27T16:35:00Z",
+        "description": "",
+        "url": "https://www.adzuna.com/land/ad/5981111320",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Bee Cave"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5971861780",
+        "title": "Application Developer-Google Cloud FullStack",
+        "company": "IBM",
+        "location": "Tarrytown, Travis County",
+        "salary_min": 123058.27,
+        "salary_max": 123058.27,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-11-19T11:50:03Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5971861780",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5998070331",
+        "title": "Fusion Internship Program | Frontier Engineer Track (Agentic/AI)",
+        "company": "Cognizant",
+        "location": "Tarrytown, Travis County",
+        "salary_min": 133442.88,
+        "salary_max": 133442.88,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-10T11:41:10Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5998070331",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5999562186",
+        "title": "Product Engineer",
+        "company": "Fresno Summit Advisors",
+        "location": "Austin, Travis County",
+        "salary_min": 200000.0,
+        "salary_max": 260000.0,
+        "salary_is_predicted": false,
+        "currency": "USD",
+        "created": "2026-12-11T07:07:26Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5999562186",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "off target",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5979982394",
+        "title": "Software Engineer, G&A Solutions Engineering (GSE)",
+        "company": "Apple",
+        "location": "Austin, Travis County",
+        "salary_min": 136097.9,
+        "salary_max": 136097.9,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-11-26T14:21:16Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5979982394",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "in scope",
+      "skills": []
+    },
+    {
+      "posting": {
+        "job_id": "6000213565",
+        "title": ".NET Angular Develope(Angular )",
+        "company": "Randstad Digital",
+        "location": "Bee Cave, Travis County",
+        "salary_min": 62077.3,
+        "salary_max": 62077.3,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-11T15:43:19Z",
+        "description": "",
+        "url": "https://www.adzuna.com/land/ad/6000213565",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Bee Cave"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5975947797",
+        "title": "Software Engineer",
+        "company": "Jobot",
+        "location": "Austin, Travis County",
+        "salary_min": 120000.0,
+        "salary_max": 150000.0,
+        "salary_is_predicted": false,
+        "currency": "USD",
+        "created": "2026-11-23T03:56:45Z",
+        "description": "",
+        "url": "https://www.adzuna.com/land/ad/5975947797",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "in scope",
+      "skills": [
+        "TypeScript"
+      ]
+    },
+    {
+      "posting": {
+        "job_id": "5999906419",
+        "title": "Staff Software Engineer, Data Platform",
+        "company": "Coinbase",
+        "location": "Tarrytown, Travis County",
+        "salary_min": 162457.05,
+        "salary_max": 162457.05,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-11T11:45:38Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5999906419",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5970529133",
+        "title": "Staff Software Engineer, Infrastructure (Datastores)",
+        "company": "Coinbase",
+        "location": "Tarrytown, Travis County",
+        "salary_min": 245003.8,
+        "salary_max": 245003.8,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-11-18T11:40:33Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5970529133",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5990607786",
+        "title": "AI Developer",
+        "company": "WhiteWater Midstream",
+        "location": "Austin, Travis County",
+        "salary_min": 92409.2,
+        "salary_max": 92409.2,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-05T01:08:00Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5990607786",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "off target",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5988264055",
+        "title": "Full Stack Software Developer - Java & .NET",
+        "company": "Cognizant",
+        "location": "Tarrytown, Travis County",
+        "salary_min": 124911.66,
+        "salary_max": 124911.66,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-03T11:39:30Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5988264055",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5989970169",
+        "title": "Senior Java Developer",
+        "company": "Judge Group, Inc.",
+        "location": "Bee Cave, Travis County",
+        "salary_min": 121980.04,
+        "salary_max": 121980.04,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-04T15:15:06Z",
+        "description": "",
+        "url": "https://www.adzuna.com/land/ad/5989970169",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Bee Cave"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5981042544",
+        "title": "Staff SW Engineer - .NET AI Engineer",
+        "company": "Visa",
+        "location": "Austin, Travis County",
+        "salary_min": 112362.77,
+        "salary_max": 112362.77,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-11-27T14:21:28Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5981042544",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "duplicate",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5999249385",
+        "title": "Staff SW Engineer - .NET AI Engineer",
+        "company": "Visa",
+        "location": "Austin, Travis County",
+        "salary_min": 133300.0,
+        "salary_max": 213400.0,
+        "salary_is_predicted": false,
+        "currency": "USD",
+        "created": "2026-12-11T03:19:48Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5999249385",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "duplicate",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5996261241",
+        "title": "Core Infrastructure Engineer 2",
+        "company": "Oracle",
+        "location": "Tarrytown, Travis County",
+        "salary_min": 183715.27,
+        "salary_max": 183715.27,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-09T11:50:59Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5996261241",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5981040697",
+        "title": "Senior Software Engineer (Full-Stack / AI-Native)",
+        "company": "Zinda Law Group",
+        "location": "Austin, Travis County",
+        "salary_min": 133969.5,
+        "salary_max": 133969.5,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-11-27T14:19:30Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5981040697",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "in scope",
+      "skills": [
+        "AI"
+      ]
+    },
+    {
+      "posting": {
+        "job_id": "6000584463",
+        "title": "Lead Python  DevOps Engineer",
+        "company": "Tek Ninjas",
+        "location": "Austin, Travis County",
+        "salary_min": 118788.0,
+        "salary_max": 126152.0,
+        "salary_is_predicted": false,
+        "currency": "USD",
+        "created": "2026-12-11T23:09:40Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/6000584463",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "off target",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5996261307",
+        "title": "Senior Application Software Engineer",
+        "company": "Oracle",
+        "location": "Tarrytown, Travis County",
+        "salary_min": 162325.11,
+        "salary_max": 162325.11,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-09T11:51:04Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5996261307",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5984813620",
+        "title": "Senior Backend Engineer",
+        "company": "TGI Sport Holdings Pty Limited",
+        "location": "Austin, Travis County",
+        "salary_min": 111608.57,
+        "salary_max": 111608.57,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-01T09:36:32Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5984813620",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "in scope",
+      "skills": []
+    },
+    {
+      "posting": {
+        "job_id": "5980479700",
+        "title": "Staff Software Engineer",
+        "company": "Trend Micro",
+        "location": "Austin, Travis County",
+        "salary_min": 167313.27,
+        "salary_max": 167313.27,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-11-27T02:29:11Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5980479700",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "duplicate",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5970238195",
+        "title": "Sr. Software Engineer, Falcon NG-SIEM, FrontTier Expansions (Hybrid)",
+        "company": "CrowdStrike",
+        "location": "Austin, Travis County",
+        "salary_min": 140000.0,
+        "salary_max": 220000.0,
+        "salary_is_predicted": false,
+        "currency": "USD",
+        "created": "2026-11-18T06:53:42Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5970238195",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "duplicate",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5994795629",
+        "title": "Senior Golang & Python Backend Engineer",
+        "company": "McAfee, Inc.",
+        "location": "Frisco, Collin County",
+        "salary_min": 220701.08,
+        "salary_max": 220701.08,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-08T11:47:36Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5994795629",
+        "areas": [
+          "US",
+          "Texas",
+          "Collin County",
+          "Frisco"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5998420932",
+        "title": "Python Developer \u2013 FastAPI / Kubernetes / Agentic AI",
+        "company": "ASCII Group LLC",
+        "location": "Bee Cave, Travis County",
+        "salary_min": 89344.86,
+        "salary_max": 89344.86,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-10T15:41:38Z",
+        "description": "",
+        "url": "https://www.adzuna.com/land/ad/5998420932",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Bee Cave"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5971749645",
+        "title": "Data Engineer II, JVM",
+        "company": "PlayStation",
+        "location": "Austin, Travis County",
+        "salary_min": 150100.0,
+        "salary_max": 225100.0,
+        "salary_is_predicted": false,
+        "currency": "USD",
+        "created": "2026-11-19T09:28:15Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5971749645",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "duplicate",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5991332221",
+        "title": "Principal Platform Software Engineer- Oracle Health- US citizenship Required",
+        "company": "Oracle",
+        "location": "Tarrytown, Travis County",
+        "salary_min": 214299.8,
+        "salary_max": 214299.8,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-05T11:51:02Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5991332221",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5988273448",
+        "title": "Mid Level React/Redux Frontend Developer (Remote)",
+        "company": "GovCIO",
+        "location": "Tarrytown, Travis County",
+        "salary_min": 145256.61,
+        "salary_max": 145256.61,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-03T11:43:39Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5988273448",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5977679654",
+        "title": "Java Developer - Senior",
+        "company": "Randstad Digital",
+        "location": "Bee Cave, Travis County",
+        "salary_min": 110558.32,
+        "salary_max": 110558.32,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-11-24T20:17:53Z",
+        "description": "",
+        "url": "https://www.adzuna.com/land/ad/5977679654",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Bee Cave"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5966767241",
+        "title": "Director / Lead Mobile App Engineer - Austin TX",
+        "company": "HealthCare Recruiters International",
+        "location": "Austin, Travis County",
+        "salary_min": 198438.52,
+        "salary_max": 198438.52,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-11-15T06:10:45Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5966767241",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "off target",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5979200564",
+        "title": "Principal Backend Architect \u2013 Rust & Distributed Systems",
+        "company": "Travoom",
+        "location": "Austin, Travis County",
+        "salary_min": 172237.1,
+        "salary_max": 172237.1,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-11-26T01:26:08Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5979200564",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "in scope",
+      "skills": [
+        "Distributed Systems",
+        "Rust"
+      ]
+    },
+    {
+      "posting": {
+        "job_id": "5969223547",
+        "title": "Frontier Engineer Senior Associate (AI/Agentic)",
+        "company": "Cognizant",
+        "location": "Tarrytown, Travis County",
+        "salary_min": 205707.6,
+        "salary_max": 205707.6,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-11-17T11:34:09Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5969223547",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 1,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5984912898",
+        "title": "Java Developer - Senior",
+        "company": "ManpowerGroup",
+        "location": "Tarrytown, Travis County",
+        "salary_min": 231409.9,
+        "salary_max": 231409.9,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-01T11:59:27Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5984912898",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5986741611",
+        "title": "Senior Oracle Engineer",
+        "company": "Syms Strategic Group, LLC ",
+        "location": "Austin, Travis County",
+        "salary_min": 119232.58,
+        "salary_max": 119232.58,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-02T16:33:41Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5986741611",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "off target",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5997231489",
+        "title": "Voice Engineer",
+        "company": "Systems Integration Solutions",
+        "location": "Dessau, Travis County",
+        "salary_min": 104901.56,
+        "salary_max": 104901.56,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-10T03:53:45Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5997231489",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Dessau"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5964287802",
+        "title": "Associate Software Engineer",
+        "company": "CDK Global",
+        "location": "Austin, Travis County",
+        "salary_min": 85000.0,
+        "salary_max": 95000.0,
+        "salary_is_predicted": false,
+        "currency": "USD",
+        "created": "2026-11-13T03:24:09Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5964287802",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "in scope",
+      "skills": []
+    },
+    {
+      "posting": {
+        "job_id": "5990088318",
+        "title": "AI Software Engineer II (Credit)",
+        "company": "NCC/ProMax",
+        "location": "Austin, Travis County",
+        "salary_min": 134065.11,
+        "salary_max": 134065.11,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-04T19:29:57Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5990088318",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "in scope",
+      "skills": [
+        "AI"
+      ]
+    },
+    {
+      "posting": {
+        "job_id": "5996233791",
+        "title": "Full Stack .NET/Angular Developer",
+        "company": "Charles Schwab",
+        "location": "Bee Cave, Travis County",
+        "salary_min": 128992.49,
+        "salary_max": 128992.49,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-09T11:11:00Z",
+        "description": "",
+        "url": "https://www.adzuna.com/land/ad/5996233791",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Bee Cave"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5998411721",
+        "title": "Sr Engineer, Software",
+        "company": "Apex Systems",
+        "location": "Bee Cave, Travis County",
+        "salary_min": 117208.43,
+        "salary_max": 117208.43,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-10T15:38:24Z",
+        "description": "",
+        "url": "https://www.adzuna.com/land/ad/5998411721",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Bee Cave"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5994797224",
+        "title": "Marketing Technology Engineer 3",
+        "company": "Oracle",
+        "location": "Tarrytown, Travis County",
+        "salary_min": 214520.22,
+        "salary_max": 214520.22,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-08T11:48:57Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5994797224",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5975258610",
+        "title": "Marketing Technology Engineer",
+        "company": "Oracle",
+        "location": "Tarrytown, Travis County",
+        "salary_min": 220485.03,
+        "salary_max": 220485.03,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-11-22T11:59:42Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5975258610",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5971847443",
+        "title": "Staff Software Engineer, Splunk Frameworks and Runtime Services",
+        "company": "Cisco",
+        "location": "Tarrytown, Travis County",
+        "salary_min": 181397.86,
+        "salary_max": 181397.86,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-11-19T11:39:56Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5971847443",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5981197101",
+        "title": "Senior Software Engineer \u2013 Oracle Application Developer",
+        "company": "Fathom Management LLC",
+        "location": "Travis Heights, Travis County",
+        "salary_min": 120000.0,
+        "salary_max": 130000.0,
+        "salary_is_predicted": false,
+        "currency": "USD",
+        "created": "2026-11-27T20:16:03Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5981197101",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Travis Heights"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5994797181",
+        "title": "Senior Software Developer - Healthcare Education Platform",
+        "company": "Oracle",
+        "location": "Tarrytown, Travis County",
+        "salary_min": 194017.02,
+        "salary_max": 194017.02,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-08T11:48:55Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5994797181",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5987874476",
+        "title": "Senior Software Engineer, AI & Cloud Applications",
+        "company": "Western Union",
+        "location": "Austin, Travis County",
+        "salary_min": 195000.0,
+        "salary_max": 220000.0,
+        "salary_is_predicted": false,
+        "currency": "USD",
+        "created": "2026-12-03T07:56:58Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5987874476",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "in scope",
+      "skills": [
+        "AI",
+        "AWS"
+      ]
+    },
+    {
+      "posting": {
+        "job_id": "5989187016",
+        "title": "Senior Oracle Engineer",
+        "company": "SSG",
+        "location": "Travis Heights, Travis County",
+        "salary_min": 85389.0,
+        "salary_max": 116975.0,
+        "salary_is_predicted": false,
+        "currency": "USD",
+        "created": "2026-12-04T01:37:42Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5989187016",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Travis Heights"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5967594690",
+        "title": "Founding Engineer",
+        "company": "Voxology AI",
+        "location": "Austin, Travis County",
+        "salary_min": 150000.0,
+        "salary_max": 250000.0,
+        "salary_is_predicted": false,
+        "currency": "USD",
+        "created": "2026-11-16T04:17:26Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5967594690",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "off target",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5964300256",
+        "title": "System Analyst - HHSC, Austin",
+        "company": "Pedigo Staffing Services",
+        "location": "Austin, Travis County",
+        "salary_min": 141007.5,
+        "salary_max": 141007.5,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-11-13T04:14:36Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5964300256",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "off target",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5971719727",
+        "title": "Forward Deployment Engineer",
+        "company": "eBay",
+        "location": "Austin, Travis County",
+        "salary_min": 118800.0,
+        "salary_max": 205600.0,
+        "salary_is_predicted": false,
+        "currency": "USD",
+        "created": "2026-11-19T09:03:20Z",
+        "description": "",
+        "url": "https://www.adzuna.com/land/ad/5971719727",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "off target",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5989799521",
+        "title": "Confluent - Staff Software Engineer",
+        "company": "IBM",
+        "location": "Tarrytown, Travis County",
+        "salary_min": 314685.34,
+        "salary_max": 314685.34,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-04T11:49:08Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5989799521",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5992197388",
+        "title": "AI Software Engineer II (Credit)",
+        "company": "NCC/ProMax",
+        "location": "Balcones, Travis County",
+        "salary_min": 151811.53,
+        "salary_max": 151811.53,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-06T05:13:27Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5992197388",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Balcones"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5998116782",
+        "title": "Senior Core Infrastructure Engineer",
+        "company": "Oracle",
+        "location": "Tarrytown, Travis County",
+        "salary_min": 196589.73,
+        "salary_max": 196589.73,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-10T11:51:05Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5998116782",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5996995204",
+        "title": "New Business Sales Representative",
+        "company": "Rocket Science Group",
+        "location": "Austin, Travis County",
+        "salary_min": 103084.12,
+        "salary_max": 103084.12,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-10T00:30:06Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5996995204",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "off target",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5989799401",
+        "title": "Senior Java API Lead - IT technical specialist",
+        "company": "Huntington National Bank",
+        "location": "Tarrytown, Travis County",
+        "salary_min": 131059.57,
+        "salary_max": 131059.57,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-04T11:49:01Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5989799401",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5991316826",
+        "title": "Senior Java/SpringBoot Developer",
+        "company": "Cognizant",
+        "location": "Tarrytown, Travis County",
+        "salary_min": 135378.55,
+        "salary_max": 135378.55,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-05T11:39:35Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5991316826",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5992874262",
+        "title": "Sr. Software Engineer",
+        "company": "CDK",
+        "location": "Austin, Travis County",
+        "salary_min": 155326.6,
+        "salary_max": 155326.6,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-06T23:13:00Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5992874262",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "in scope",
+      "skills": []
+    },
+    {
+      "posting": {
+        "job_id": "5992220861",
+        "title": "Software Development Engineer II, System Health",
+        "company": "Amazon",
+        "location": "Austin, Travis County",
+        "salary_min": 143700.0,
+        "salary_max": 194400.0,
+        "salary_is_predicted": false,
+        "currency": "USD",
+        "created": "2026-12-06T05:17:45Z",
+        "description": "",
+        "url": "https://www.adzuna.com/land/ad/5992220861",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "off target",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5995781700",
+        "title": "Staff Agentic AI Engineer, MTS 2",
+        "company": "eBay",
+        "location": "Austin, Travis County",
+        "salary_min": 136000.0,
+        "salary_max": 228600.0,
+        "salary_is_predicted": false,
+        "currency": "USD",
+        "created": "2026-12-09T04:31:18Z",
+        "description": "",
+        "url": "https://www.adzuna.com/land/ad/5995781700",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "duplicate",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5999249258",
+        "title": "Senior Software Engineer- Product Reliability Engineering",
+        "company": "Visa",
+        "location": "Austin, Travis County",
+        "salary_min": 157586.31,
+        "salary_max": 157586.31,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-11T03:19:46Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5999249258",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "duplicate",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5999249878",
+        "title": "Software Engineer - Sr. Consultant level",
+        "company": "Visa",
+        "location": "Austin, Travis County",
+        "salary_min": 152200.0,
+        "salary_max": 243700.0,
+        "salary_is_predicted": false,
+        "currency": "USD",
+        "created": "2026-12-11T03:19:53Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5999249878",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "duplicate",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5981041986",
+        "title": "Software Developer",
+        "company": "Experis",
+        "location": "Austin, Travis County",
+        "salary_min": 123040.2,
+        "salary_max": 123040.2,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-11-27T14:20:52Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5981041986",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "in scope",
+      "skills": []
+    },
+    {
+      "posting": {
+        "job_id": "5970259495",
+        "title": "Java Developer for TxDOT, Austin",
+        "company": "Pedigo Staffing Services",
+        "location": "Austin, Travis County",
+        "salary_min": 150450.23,
+        "salary_max": 150450.23,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-11-18T07:21:01Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5970259495",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "in scope",
+      "skills": [
+        "Java"
+      ]
+    },
+    {
+      "posting": {
+        "job_id": "5963433444",
+        "title": "Senior Full Stack Developer",
+        "company": "Cadmus",
+        "location": "Tarrytown, Travis County",
+        "salary_min": 141222.42,
+        "salary_max": 141222.42,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-11-12T11:34:13Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5963433444",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5979562948",
+        "title": "Sr. Software Engineer - SDMF (Hybrid)",
+        "company": "CrowdStrike",
+        "location": "Austin, Travis County",
+        "salary_min": 140000.0,
+        "salary_max": 220000.0,
+        "salary_is_predicted": false,
+        "currency": "USD",
+        "created": "2026-11-26T07:01:09Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5979562948",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "duplicate",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5980909612",
+        "title": "Principal Core Infrastructure Engineer",
+        "company": "Oracle",
+        "location": "Tarrytown, Travis County",
+        "salary_min": 231520.27,
+        "salary_max": 231520.27,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-11-27T11:53:35Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5980909612",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5970066571",
+        "title": "Full-Stack Software Engineer",
+        "company": "TerraFirma",
+        "location": "Austin, Travis County",
+        "salary_min": 157097.14,
+        "salary_max": 157097.14,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-11-18T03:51:00Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5970066571",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "in scope",
+      "skills": [
+        "AI"
+      ]
+    },
+    {
+      "posting": {
+        "job_id": "5971847751",
+        "title": "Senior Software Engineer, Financial Integrity",
+        "company": "Coinbase",
+        "location": "Tarrytown, Travis County",
+        "salary_min": 162503.84,
+        "salary_max": 162503.84,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-11-19T11:40:12Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5971847751",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "6000452337",
+        "title": "GPS HST Software Engineer III",
+        "company": "Deloitte",
+        "location": "Travis Heights, Travis County",
+        "salary_min": 210909.39,
+        "salary_max": 210909.39,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-11T20:19:19Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/6000452337",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Travis Heights"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5987810914",
+        "title": "Data Engineer/Analyst",
+        "company": "Incline P&C Group",
+        "location": "Austin, Travis County",
+        "salary_min": 115124.4,
+        "salary_max": 115124.4,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-03T07:43:23Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5987810914",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "off target",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5999247675",
+        "title": "Sr. SW AI Engineer",
+        "company": "Visa",
+        "location": "Austin, Travis County",
+        "salary_min": 110700.0,
+        "salary_max": 171800.0,
+        "salary_is_predicted": false,
+        "currency": "USD",
+        "created": "2026-12-11T03:19:29Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5999247675",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "duplicate",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5979847411",
+        "title": "Sr. Software Engineer - SDMF (Hybrid)",
+        "company": "CrowdStrike",
+        "location": "Tarrytown, Travis County",
+        "salary_min": 258418.98,
+        "salary_max": 258418.98,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-11-26T11:37:23Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5979847411",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5981925189",
+        "title": "Full Stack .NET/Angular Developer",
+        "company": "Charles Schwab",
+        "location": "Tarrytown, Travis County",
+        "salary_min": 139459.11,
+        "salary_max": 139459.11,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-11-28T11:44:38Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5981925189",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5973564614",
+        "title": "Software Engineer II - Engine Team, LogScale (Hybrid)",
+        "company": "CrowdStrike",
+        "location": "Austin, Travis County",
+        "salary_min": 100000.0,
+        "salary_max": 150000.0,
+        "salary_is_predicted": false,
+        "currency": "USD",
+        "created": "2026-11-21T00:06:40Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5973564614",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Austin"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "duplicate",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5996249524",
+        "title": "Full Stack Engineer",
+        "company": "Charles Schwab",
+        "location": "Tarrytown, Travis County",
+        "salary_min": 180837.88,
+        "salary_max": 180837.88,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-09T11:41:19Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5996249524",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5977334831",
+        "title": "Senior Software Developer | Oracle Database Platform Engineering",
+        "company": "Oracle",
+        "location": "Tarrytown, Travis County",
+        "salary_min": 154776.97,
+        "salary_max": 154776.97,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-11-24T11:55:14Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5977334831",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Tarrytown"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    },
+    {
+      "posting": {
+        "job_id": "5990236856",
+        "title": "Frontend Architect",
+        "company": "Molex",
+        "location": "Travis Heights, Travis County",
+        "salary_min": 210096.75,
+        "salary_max": 210096.75,
+        "salary_is_predicted": true,
+        "currency": "USD",
+        "created": "2026-12-04T20:14:27Z",
+        "description": "",
+        "url": "https://www.adzuna.com/details/5990236856",
+        "areas": [
+          "US",
+          "Texas",
+          "Travis County",
+          "Travis Heights"
+        ],
+        "search_variant": "Backend Developer",
+        "search_location": "Austin, Texas",
+        "search_page": 2,
+        "search_days": 30,
+        "search_matches": 94,
+        "nationwide_expansion": false,
+        "source": "adzuna"
+      },
+      "decision": "outside or unverified location",
+      "skills": null
+    }
+  ]
+}

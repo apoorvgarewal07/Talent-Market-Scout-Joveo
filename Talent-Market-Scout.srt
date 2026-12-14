@@ -1,0 +1,181 @@
+1
+00:00:00,000 --> 00:00:05,123
+A hiring manager asks for an engineer in
+Texas. Which jobs should we compare?
+
+2
+00:00:05,123 --> 00:00:10,178
+Talent Market Scout asks for the missing
+details, searches real job ads, and
+
+3
+00:00:10,178 --> 00:00:13,172
+builds a brief about demand, pay, and
+skills.
+
+4
+00:00:13,722 --> 00:00:18,641
+Here's the LangGraph workflow. Two
+decisions shape the run. Is the request
+
+5
+00:00:18,641 --> 00:00:23,825
+clear enough to search? And once the ads
+come back, do we have enough relevant
+
+6
+00:00:23,825 --> 00:00:25,155
+postings to analyse?
+
+7
+00:00:25,705 --> 00:00:30,422
+The graph uses a typed state called
+ScoutState. It keeps the request, answers,
+
+8
+00:00:30,422 --> 00:00:34,958
+search plan, and postings together.
+Keeping raw results apart from filtered
+
+9
+00:00:34,958 --> 00:00:38,587
+postings makes it possible to explain why
+the counts change.
+
+10
+00:00:39,137 --> 00:00:44,237
+For our Texas example, the agent asks
+about the discipline and city. The user
+
+11
+00:00:44,237 --> 00:00:49,073
+chooses backend software engineering in
+Austin, with hybrid work. A clear
+
+12
+00:00:49,073 --> 00:00:52,849
+request, like Data Analyst in Bangalore,
+skips this step.
+
+13
+00:00:53,399 --> 00:00:58,012
+In the clarification node, interrupt
+pauses the graph. A SQLite checkpoint
+
+14
+00:00:58,012 --> 00:01:02,875
+saves its state. The interface sends the
+answers back with a resume command on
+
+15
+00:01:02,875 --> 00:01:06,491
+the same thread, so the search uses the
+clarified request.
+
+16
+00:01:07,041 --> 00:01:11,294
+Next, the model chooses job titles and
+pages through a LangChain tool
+
+17
+00:01:11,294 --> 00:01:15,733
+connected to Adzuna. Users can review the
+plan before fetching. The tool
+
+18
+00:01:15,733 --> 00:01:18,568
+enforces the approved location and date
+range.
+
+19
+00:01:19,118 --> 00:01:23,498
+After filtering and removing duplicates,
+fewer than thirty relevant ads
+
+20
+00:01:23,498 --> 00:01:28,247
+trigger a broader search. The first retry
+widens the dates. The second adds a
+
+21
+00:01:28,247 --> 00:01:32,750
+nationwide comparison. National salaries
+stay separate from the local pay
+
+22
+00:01:32,750 --> 00:01:33,120
+range.
+
+23
+00:01:33,670 --> 00:01:38,338
+For larger searches, the Send function
+distributes batches of forty ads for
+
+24
+00:01:38,338 --> 00:01:43,192
+parallel analysis. The model extracts
+skills from each snippet. If it misses a
+
+25
+00:01:43,192 --> 00:01:46,802
+posting, the agent retries and reports any
+remaining gaps.
+
+26
+00:01:47,352 --> 00:01:52,022
+Python counts unique posting IDs for each
+skill. That means Postgres and
+
+27
+00:01:52,022 --> 00:01:56,237
+PostgreSQL in the same ad count just once.
+Snippets can leave out
+
+28
+00:01:56,237 --> 00:01:59,804
+requirements, so skill confidence never
+exceeds Medium.
+
+29
+00:02:00,354 --> 00:02:05,351
+Here's the Bangalore example, reanalysed
+offline from cached ads. Of a hundred
+
+30
+00:02:05,351 --> 00:02:10,219
+and fifty results, fifty seven passed the
+filters. Fifty four employers were
+
+31
+00:02:10,219 --> 00:02:13,486
+hiring, and nineteen ads appeared in the
+past week.
+
+32
+00:02:14,036 --> 00:02:18,826
+Only five ads provided usable pay. That's
+just enough to show the middle fifty
+
+33
+00:02:18,826 --> 00:02:23,431
+percent, with low confidence. The hiring
+outlook measures competition among
+
+34
+00:02:23,431 --> 00:02:27,238
+employers. It can't tell us how many
+candidates are available.
+
+35
+00:02:27,788 --> 00:02:32,061
+The final brief comes in Markdown for the
+hiring team and JSON for review.
+
+36
+00:02:32,061 --> 00:02:36,219
+Each evidence record links back to a
+posting, so you can check which ads
+
+37
+00:02:36,219 --> 00:02:37,836
+contributed to the findings.
