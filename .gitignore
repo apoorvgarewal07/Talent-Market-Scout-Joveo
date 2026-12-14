@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+backend/database/cache/
+backend/database/outputs/
+backend/database/*.db
+backend/database/*.db-shm
+backend/database/*.db-wal
+*.db
+*.db-shm
+*.db-wal
